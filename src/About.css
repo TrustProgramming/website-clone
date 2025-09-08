@@ -1,0 +1,81 @@
+.about-page {
+  display: flex;
+  color: black;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px;
+  margin-top: 50px;
+  font-family: sans-serif;
+}
+.about-page h1 {
+  margin-bottom: 30px;
+  font-weight: 100;
+  font-size: 30px;
+  align-self: flex-start;
+  margin-left: 7%;
+}
+.about-para {
+  max-width: 500px;
+  margin-top: 10px;
+  line-height: 1.7;
+  color: #666666;
+  font-weight: 400;
+  font-size: 1rem;
+  margin-left: 125px;
+}
+.about-content {
+  display: flex;
+  gap: 40px;
+  width: 100%;
+  max-width: 1000px;
+}
+.about-image {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.about-image img {
+  width: 550px;
+  height: auto;
+  border-radius: 5px;
+  object-fit: cover;
+  margin-left: -50px;
+}
+.about-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+.skill-group {
+  margin-bottom: 30px;
+  position: relative;
+}
+.skill-group h5 {
+  margin-bottom: 8px;
+  font-weight: 700;
+  font-size: 15px;
+}
+.progress-bar-container {
+  background-color: #eee;
+  height: 5px;
+  border-radius: 5px;
+  position: relative;
+}
+.progress-bar-fill {
+  height: 5px;
+  background-color: #fab95b;
+  border-radius: 5px;
+}
+.progress-tag {
+  position: absolute;
+  top: -25px;
+  padding: 3px 6px;
+  background-color: #fab95b;
+  color: white;
+  font-size: 12px;
+  border-radius: 4px;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}

@@ -1,0 +1,56 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+.home-page {
+  height: 100vh;
+  background-image: url("https://preview.colorlib.com/theme/credo/images/credo_img_1.jpg.webp");
+  background-size: 163%;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding-left: 150px;
+  padding-top: 100px;
+  color: white;
+}
+.all-content {
+  max-width: 600px;
+}
+.all-content h1,
+.all-content h4,
+.all-content p,
+.all-content button {
+  font-weight: 350;
+  font-size: 23px;
+  margin-bottom: 20px;
+  line-height: 1.4;
+}
+.all-content button {
+  font-size: 1.1rem;
+}
+.all-content p {
+  color: #6c757d;
+}
+.all-content h1 {
+  font-size: 50px;
+}
+.button {
+  padding: 12px 30px;
+  font-size: 15px;
+  border-radius: 40px;
+  background-color: #fab95b;
+  border: none;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+.button:hover {
+  background-color: black;
+}
